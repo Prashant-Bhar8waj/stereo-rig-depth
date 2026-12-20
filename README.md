@@ -5,7 +5,7 @@ depth measurement. Then I looked at three questions and answered each with numbe
 grows with distance, what a calibration error that small does to it, and how to find and undo a camera
 that has moved by a few hundredths of a degree since it was calibrated.
 
-I did it the same way as in [calib-from-scratch](../calib-from-scratch). The pictures are rendered
+I did it the same way as in [calib-from-scratch](https://github.com/Prashant-Bhar8waj/camera_calibration). The pictures are rendered
 through cameras whose true numbers are known, so I can measure every error against the truth. OpenCV
 finds the corners.
 
