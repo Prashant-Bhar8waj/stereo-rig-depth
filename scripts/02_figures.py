@@ -16,9 +16,15 @@ from importlib.machinery import SourceFileLoader
 
 from stereorig import camera, stereo, synth
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import notes_style  # noqa: E402  (the look of my study notes)
+
+notes_style.use()
+
+
 E = SourceFileLoader("experiments", str(ROOT / "scripts/01_experiments.py")).load_module()
 OUT = ROOT / "docs/figures"
-BLUE, ORANGE, GREEN, RED, GREY = "#1f77b4", "#e8890c", "#2ca02c", "#d62728", "#8a96a3"
+BLUE, ORANGE, GREEN, RED, GREY = "#2F80ED", "#E8590C", "#12936B", "#D62828", "#8a96a3"
 
 
 def clean(ax):
